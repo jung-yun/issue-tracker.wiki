@@ -4,7 +4,7 @@
 `feat-iOS-c`
 
 ## 커밋 메시지
-https://udacity.github.io/git-styleguide/
+https://udacity.github.io/git-styleguide/  
 `Fix: #23 MJ`
 `Chore: #13 네`
 
