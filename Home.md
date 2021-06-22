@@ -14,5 +14,5 @@ https://udacity.github.io/git-styleguide/
 ## 마일스톤 네이밍
 `[FE] 이브 마일스톤 설명 1주차`
 
-## mock API
-https://documenter.getpostman.com/view/16151458/TzY7dZPP
+## API 참고
+https://documenter.getpostman.com/view/12383029/TzeXjSg7
